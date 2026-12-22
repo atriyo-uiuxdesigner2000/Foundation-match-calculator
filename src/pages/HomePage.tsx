@@ -71,7 +71,7 @@ const POPULAR_MATCHES = [
 
 export function HomePage() {
   usePageSeo({
-    title: 'ShadeMatch — Foundation & Concealer Shade Matcher',
+    title: 'ShadeMatch — Foundation & Concealer Match Calculator',
     description:
       'Color-Science Foundation & Concealer Shade Matcher — with Undertone Lock, Oxidation Alerts & Side-by-Side Swatches across 20 Global & Indian beauty brands.',
     canonicalPath: '/',
